@@ -1,0 +1,33 @@
+.venv/
+__pycache__/
+*.py[cod]
+temp_python_work/
+.vscode/
+.idea/
+
+# Logs and runtime output
+*.log
+out.txt
+output.txt
+streamlit_*stdout.log
+streamlit_*stderr.log
+
+# Local auth / secrets (do not publish)
+client_secrets.json
+credentials.json
+service_account.json
+token.pickle
+
+# Generated data/reports
+papers.csv
+papers_reviewed.csv
+papers_literature_review*.csv
+papers_literature_review*.html
+test_*.csv
+test_*.html
+article_summary.csv
+
+# Local folders with generated artifacts
+Agent Downloaded articles/
+literature_reviews_archive/
+orchestrator_logs/

@@ -1,0 +1,13 @@
+# Core pipeline dependencies
+anthropic
+pandas
+requests
+beautifulsoup4
+scholarly
+arxiv
+streamlit
+
+# Google Drive upload
+google-auth
+google-auth-httplib2
+google-api-python-client

@@ -1,0 +1,7 @@
+repos:
+  - repo: local
+    hooks:
+      - id: py-compile-check
+        name: Python syntax check
+        entry: python scripts/check_syntax.py
+        language: script
