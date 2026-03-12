@@ -8,7 +8,7 @@ import html as html_lib
 import re
 import shutil
 from pathlib import Path
-from typing import Iterable
+from typing import Iterable, Optional
 
 import pandas as pd
 import streamlit as st
@@ -275,7 +275,7 @@ def _render_html_report(path: Path) -> None:
 
 def _download_row(
     html_path: Path,
-    csv_path: Path | None = None,
+    csv_path: Optional[Path] = None,
     key_prefix: str = "download",
 ) -> None:
     html_bytes = _read_bytes(html_path)
